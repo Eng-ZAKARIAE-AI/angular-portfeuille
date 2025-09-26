@@ -1,0 +1,55 @@
+/* Global styles for the portfolio */
+:root {
+  --brand: #0d6efd;
+  --dark: #0b132b;
+  --muted: #6c757d;
+  --light: #f8f9fa;
+}
+
+html, body { height: 100%; }
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", sans-serif;
+  background-color: var(--light);
+  color: #212529;
+}
+
+.app-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1 0 auto;
+}
+
+footer {
+  flex-shrink: 0;
+}
+
+.section {
+  padding: 4rem 0;
+}
+
+.section-title {
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+}
+
+.card-img-top {
+  object-fit: cover;
+  height: 180px;
+}
+
+.navbar-brand {
+  font-weight: 700;
+}
+
+.hero {
+  background: linear-gradient(135deg, #e3f2fd, #fff);
+  border-radius: 1rem;
+  padding: 3rem;
+}
+
+.badge + .badge { margin-left: .25rem; }

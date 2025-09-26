@@ -1,0 +1,20 @@
+<section class="section">
+  <div class="container">
+    <h2 class="section-title">Skills</h2>
+    <div class="row g-4">
+      <div class="col-12 col-md-6" *ngFor="let s of skills">
+        <div class="card shadow-sm">
+          <div class="card-body">
+            <div class="d-flex justify-content-between mb-2">
+              <strong>{{ s.name }}</strong>
+              <span class="text-secondary">{{ s.level }}%</span>
+            </div>
+            <div class="progress" role="progressbar" aria-label="{{s.name}} level" aria-valuemin="0" aria-valuemax="100" [attr.aria-valuenow]="s.level">
+              <div class="progress-bar" [style.width.%]="s.level"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

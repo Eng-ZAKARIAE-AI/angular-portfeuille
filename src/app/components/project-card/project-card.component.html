@@ -1,0 +1,13 @@
+<div class="card h-100 shadow-sm">
+  <img *ngIf="image" [src]="image" class="card-img-top" [alt]="title">
+  <div class="card-body d-flex flex-column">
+    <h5 class="card-title">{{ title }}</h5>
+    <p class="card-text text-secondary">{{ description }}</p>
+    <div class="mt-auto d-flex align-items-center justify-content-between">
+      <div>
+        <span *ngFor="let tag of tags" class="badge text-bg-light border">{{ tag }}</span>
+      </div>
+      <a *ngIf="link" [href]="link" target="_blank" rel="noopener" class="btn btn-sm btn-outline-primary">View</a>
+    </div>
+  </div>
+</div>

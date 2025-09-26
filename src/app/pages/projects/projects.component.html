@@ -1,0 +1,16 @@
+<section class="section">
+  <div class="container">
+    <h2 class="section-title">Projects</h2>
+    <div class="row g-4">
+      <div class="col-12 col-sm-6 col-lg-4" *ngFor="let p of projects">
+        <app-project-card
+          [title]="p.title"
+          [description]="p.description"
+          [image]="p.image"
+          [tags]="p.tags"
+          [link]="p.link">
+        </app-project-card>
+      </div>
+    </div>
+  </div>
+</section>
